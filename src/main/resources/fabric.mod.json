@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "everfallradio",
+  "version": "${version}",
+  "name": "EVERFALL Radio",
+  "description": "Server-side MineShield-style radio block for Simple Voice Chat.",
+  "authors": [
+    "EVERFALL"
+  ],
+  "license": "All Rights Reserved",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "ru.everfall.radio.EverfallRadio"
+    ],
+    "voicechat": [
+      "ru.everfall.radio.RadioVoicePlugin"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "voicechat": "*"
+  },
+  "mixins": [
+    "everfallradio.mixins.json"
+  ]
+}

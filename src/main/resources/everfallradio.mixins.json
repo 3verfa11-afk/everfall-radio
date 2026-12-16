@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.everfall.radio.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "JukeboxBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

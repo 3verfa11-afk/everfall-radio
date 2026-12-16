@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "PNP",
+    "PCP",
+    "NRT"
+  ],
+  "key": {
+    "P": { "tag": "minecraft:planks" },
+    "N": { "item": "minecraft:note_block" },
+    "C": { "item": "minecraft:chiseled_copper" },
+    "R": { "item": "minecraft:redstone" },
+    "T": { "item": "minecraft:netherite_ingot" }
+  },
+  "result": {
+    "id": "minecraft:jukebox",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": { "everfall_radio": true },
+      "minecraft:item_name": { "text": "Радио" }
+    }
+  }
+}
